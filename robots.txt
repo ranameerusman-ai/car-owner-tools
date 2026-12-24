@@ -1,4 +1,4 @@
-# Calc for Cars — robots.txt
+# Calc for Cars - robots.txt
 # All search engines and AI assistants are welcome to crawl and cite this site.
 
 User-agent: *
