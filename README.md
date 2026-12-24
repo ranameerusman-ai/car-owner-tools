@@ -1,14 +1,14 @@
 # Car Owner Tools
 
 Free calculators for car owners (USA / worldwide): tire size, MPG, fuel cost,
-car insurance, depreciation and fuel consumption — plus a blog. Static HTML/CSS/JS,
+car insurance, depreciation and fuel consumption: plus a blog. Static HTML/CSS/JS,
 no server, no personal data collected.
 
 ## Structure
 
-- `index.html` — homepage with tool search
-- `tools/*/index.html` — the 6 calculators (working JS, SEO titles under 60 chars)
-- `blog/` — blog index + 5 starter posts
+- `index.html`: homepage with tool search
+- `tools/*/index.html`: the 6 calculators (working JS, SEO titles under 60 chars)
+- `blog/`: blog index + 5 starter posts
 - `about/`, `contact/`, `privacy-policy/`, `terms-of-service/`
 - `assets/css/style.css`, `assets/js/site.js`
 - `sitemap.xml`, `robots.txt`, `vercel.json`
@@ -35,12 +35,12 @@ Calculator test cases (also exposed as `window.__test` in each tool page):
 1. Create a GitHub repo (e.g. `car-tools-site`) and push this folder.
 2. In Vercel: Add New Project -> Import the repo -> Deploy (no build step).
 3. The site goes live on `*.vercel.app`; connect a custom domain later.
-4. After launch, submit `https://www.carownertools.com/sitemap.xml` in
+4. After launch, submit `https://www.calcforcars.com/sitemap.xml` in
    Google Search Console.
 
 ## Before launch
 
-- Replace the placeholder contact email `hello@carownertools.com` on the
+- Replace the placeholder contact email `hello@calcforcars.com` on the
   contact page with the real one.
-- Pick the final domain and update the `carownertools.com` URLs in
+- Pick the final domain and update the `calcforcars.com` URLs in
   `index.html` (JSON-LD), `sitemap.xml` and `robots.txt`.
