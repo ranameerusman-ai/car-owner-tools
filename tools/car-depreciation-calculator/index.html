@@ -116,7 +116,7 @@
 <input type="number" id="years" min="0" max="30" step="1" value="3" /></div>
 <div class="field"><label for="rate">Annual depreciation rate (%)</label>
 <input type="number" id="rate" min="1" max="40" step="0.5" value="15" />
-<span class="hint">Most cars keep 80&ndash;85% of their value a year early on, then 90&ndash;92% a year after that. Use 15% if you are unsure.</span></div>
+<span class="hint">Most cars keep 80-85% of their value a year early on, then 90-92% a year after that. Use 15% if you are unsure.</span></div>
 <div class="field"><label>Or pick a preset</label><div class="seg3" id="presetSeg">
 <button type="button" data-v="20" aria-pressed="false">New car (20%)</button>
 <button type="button" data-v="15" aria-pressed="true">Average (15%)</button>
@@ -124,32 +124,32 @@
 </div></div>
 </div>
 <div class="card result-card" aria-live="polite"><span class="result-label">Your result &middot; updates as you type</span><h2>What it is worth now</h2>
-<div class="big-num"><span id="value">&mdash;</span></div>
-<p class="range-line">Value change so far: <strong id="lost">&mdash;</strong> (<strong id="lostPct">&mdash;</strong>)</p>
-<div class="vs"><div class="vs-box"><div class="t">Value after 1 year</div><div class="v" id="y1">&mdash;</div><div class="y">the largest single-year change</div></div>
-<div class="vs-box"><div class="t">Value after 5 years</div><div class="v" id="y5">&mdash;</div><div class="y">if the rate stays the same</div></div></div>
+<div class="big-num"><span id="value">-</span></div>
+<p class="range-line">Value change so far: <strong id="lost">-</strong> (<strong id="lostPct">-</strong>)</p>
+<div class="vs"><div class="vs-box"><div class="t">Value after 1 year</div><div class="v" id="y1">-</div><div class="y">the largest single-year change</div></div>
+<div class="vs-box"><div class="t">Value after 5 years</div><div class="v" id="y5">-</div><div class="y">if the rate stays the same</div></div></div>
 <div class="breakdown"><h3>Year by year</h3><div id="breakdownRows"></div></div>
-<div class="verdict good" id="verdict">&mdash;</div>
+<div class="verdict good" id="verdict">-</div>
 <p class="note">Maths: value after n years = purchase price &times; (1 &minus; rate)<sup>n</sup>. This balance method matches how most cars actually change in value, fastest first, then steadier.</p>
 </div></div>
   <section class="block">
     <h2>Introduction</h2>
     <p class="intro">A new car starts its journey at full value, and the value changes fastest in the first few years. Knowing what your car is worth now helps you decide when to sell, what insurance cover you need, and whether that new car is worth the price.</p>
-    <p>This calculator works out your car&rsquo;s current value from what you paid, how old it is, and an average yearly depreciation rate. The result is an estimate &mdash; the real market value also depends on mileage, condition and demand &mdash; but it shows you the pattern clearly: the first years bring the biggest change.</p>
+    <p>This calculator works out your car's current value from what you paid, how old it is, and an average yearly depreciation rate. The result is an estimate, the real market value also depends on mileage, condition and demand, but it shows you the pattern clearly: the first years bring the biggest change.</p>
   </section>
   <section class="block">
     <h2>How to use this calculator</h2>
-    <p class="intro">Three quick steps &mdash; the value updates as you type.</p>
+    <p class="intro">Three quick steps, the value updates as you type.</p>
     <div class="steps">
       <div class="step"><span class="n">STEP 1</span><h3>Enter what you paid</h3><p>Type in the purchase price of the car.</p></div>
-      <div class="step"><span class="n">STEP 2</span><h3>Enter the car&rsquo;s age</h3><p>How many years old is it now? The default is 3 years.</p></div>
+      <div class="step"><span class="n">STEP 2</span><h3>Enter the car's age</h3><p>How many years old is it now? The default is 3 years.</p></div>
       <div class="step"><span class="n">STEP 3</span><h3>Set the yearly rate</h3><p>The default rate is 15% a year. Set it higher for luxury cars, lower for models known to hold their value.</p></div>
     </div>
   </section>
   <section class="block">
     <h2>How the value is calculated</h2>
     <p class="intro">The value changes by the same percentage every year, applied to the current value each time.</p>
-    <p>Value after one year = price &times; (1 &minus; rate). Repeat for each year. At a 15% rate, a $30,000 car is worth $25,500 after one year, $21,675 after two, and about $18,424 after three &mdash; the same figures shown in the year-by-year table above.</p>
+    <p>Value after one year = price &times; (1 &minus; rate). Repeat for each year. At a 15% rate, a $30,000 car is worth $25,500 after one year, $21,675 after two, and about $18,424 after three, the same figures shown in the year-by-year table above.</p>
   </section>
   <section class="block">
     <h2>How to keep more value</h2>
@@ -165,7 +165,7 @@
 <p class="intro">The pattern is remarkably consistent across brands, the first years bring the biggest change.</p>
 <div class="factors">
 <div class="factor"><span class="impact">~20% IN YEAR 1</span><h3>The first year</h3><p>A new car typically keeps about four-fifths of its value after the first year, with the biggest change in the first months.</p></div>
-<div class="factor"><span class="impact">~40&ndash;50% BY YEAR 3</span><h3>Three years in</h3><p>After three years most cars are worth roughly half what they cost new. This is why 3-year-old cars are often the best value buys.</p></div>
+<div class="factor"><span class="impact">~40-50% BY YEAR 3</span><h3>Three years in</h3><p>After three years most cars are worth roughly half what they cost new. This is why 3-year-old cars are often the best value buys.</p></div>
 <div class="factor"><span class="impact">SLOWS AFTER YEAR 5</span><h3>Later years</h3><p>Value changes ease a lot after five years. A well-kept 8-year-old car keeps nearly all of its value each year.</p></div>
 <div class="factor"><span class="impact">BRAND MATTERS</span><h3>Some hold value better</h3><p>Toyota, Honda and some trucks and SUVs hold value better than average; luxury cars and large sedans usually change value fastest.</p></div>
 <div class="factor"><span class="impact">MILEAGE COUNTS</span><h3>Miles and condition</h3><p>High mileage, heavy wear and poor condition all change value faster than the average rate used here.</p></div>
@@ -173,10 +173,10 @@
 </div></section>
 <section class="block"><h2>Frequently asked questions</h2>
 <details><summary>How do I calculate car depreciation?</summary><p>Multiply the purchase price by (1 &minus; annual rate) for each year. At a 15% rate, a $30,000 car is worth $25,500 after one year, $21,675 after two, and about $18,424 after three.</p></details>
-<details><summary>What is a normal depreciation rate?</summary><p>Most cars keep 80&ndash;85% of their value a year in the first few years, then 88&ndash;92% a year after that. This calculator uses one average rate, set it higher for luxury cars, lower for models known to hold value.</p></details>
-<details><summary>When does a car's value settle?</summary><p>The yearly change becomes small after 8&ndash;10 years. Very old cars in good condition can even rise in value if they become collectable.</p></details>
-<details><summary>Is it better to buy new or used?</summary><p>On value alone, used wins: the first-year change is already behind you. Buying a 2&ndash;3 year old car often gets you most of the car for roughly half the price.</p></details>
-    <details><summary>How do I find my car&rsquo;s real market value?</summary><p>Check what similar cars &mdash; same model, year and mileage &mdash; are advertised for in your area. This calculator gives an estimate from the rate you set; the market price is what buyers are actually paying.</p></details>
+<details><summary>What is a normal depreciation rate?</summary><p>Most cars keep 80-85% of their value a year in the first few years, then 88-92% a year after that. This calculator uses one average rate, set it higher for luxury cars, lower for models known to hold value.</p></details>
+<details><summary>When does a car's value settle?</summary><p>The yearly change becomes small after 8-10 years. Very old cars in good condition can even rise in value if they become collectable.</p></details>
+<details><summary>Is it better to buy new or used?</summary><p>On value alone, used wins: the first-year change is already behind you. Buying a 2-3 year old car often gets you most of the car for roughly half the price.</p></details>
+    <details><summary>How do I find my car's real market value?</summary><p>Check what similar cars, same model, year and mileage, are advertised for in your area. This calculator gives an estimate from the rate you set; the market price is what buyers are actually paying.</p></details>
 </section>
 <div class="related"><h2>Related tools</h2><ul><li><a href="../car-insurance-calculator/">Car Insurance Calculator<span>Estimate your premium by state and age</span></a></li><li><a href="../mpg-calculator/">MPG Calculator<span>Work out your real MPG</span></a></li><li><a href="../fuel-cost-calculator/">Fuel Cost Calculator<span>Plan the cost of any trip</span></a></li></ul></div>
 </main>
